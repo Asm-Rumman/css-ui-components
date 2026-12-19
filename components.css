@@ -1,0 +1,47 @@
+/* Small reusable UI components in plain CSS. Customise the variables to change the theme. */
+:root {
+  --ui-primary: #2563eb;
+  --ui-danger: #dc2626;
+  --ui-success: #16a34a;
+  --ui-ink: #1f2937;
+  --ui-border: #d1d5db;
+  --ui-radius: 8px;
+}
+
+/* Buttons: .btn plus a variant (.btn-primary, .btn-outline, .btn-danger) */
+.btn { display: inline-block; padding: .55rem 1.2rem; border: 2px solid transparent; border-radius: var(--ui-radius);
+  font: inherit; font-weight: 600; cursor: pointer; text-decoration: none; transition: filter .15s; }
+.btn:hover { filter: brightness(.92); }
+.btn:focus-visible { outline: 3px solid color-mix(in srgb, var(--ui-primary) 40%, transparent); outline-offset: 2px; }
+.btn-primary { background: var(--ui-primary); color: #fff; }
+.btn-danger { background: var(--ui-danger); color: #fff; }
+.btn-outline { background: transparent; color: var(--ui-primary); border-color: var(--ui-primary); }
+.btn[disabled] { opacity: .5; cursor: not-allowed; }
+
+/* Card */
+.card { background: #fff; border: 1px solid var(--ui-border); border-radius: var(--ui-radius); padding: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+.card-title { margin: 0 0 .5rem; font-size: 1.15rem; }
+
+/* Badges */
+.badge { display: inline-block; padding: .1rem .6rem; border-radius: 999px; font-size: .8rem; font-weight: 600; color: #fff; background: var(--ui-primary); }
+.badge-success { background: var(--ui-success); }
+.badge-danger { background: var(--ui-danger); }
+
+/* Alerts */
+.alert { padding: .8rem 1rem; border-left: 4px solid var(--ui-primary); background: #eff6ff; border-radius: 4px; }
+.alert-success { border-color: var(--ui-success); background: #f0fdf4; }
+.alert-danger { border-color: var(--ui-danger); background: #fef2f2; }
+
+/* Form fields */
+.field { display: grid; gap: .3rem; margin-bottom: 1rem; font-weight: 600; }
+.field input, .field select, .field textarea { padding: .55rem .7rem; border: 1px solid var(--ui-border); border-radius: var(--ui-radius); font: inherit; font-weight: 400; }
+.field input:focus, .field select:focus, .field textarea:focus { outline: 2px solid var(--ui-primary); border-color: transparent; }
+
+/* Toggle switch: <label class="switch"><input type="checkbox"><span class="slider"></span></label> */
+.switch { position: relative; display: inline-block; width: 46px; height: 26px; }
+.switch input { opacity: 0; width: 0; height: 0; }
+.slider { position: absolute; inset: 0; background: #9ca3af; border-radius: 999px; cursor: pointer; transition: background .2s; }
+.slider::before { content: ""; position: absolute; width: 20px; height: 20px; left: 3px; top: 3px; background: #fff; border-radius: 50%; transition: transform .2s; }
+.switch input:checked + .slider { background: var(--ui-primary); }
+.switch input:checked + .slider::before { transform: translateX(20px); }
+.switch input:focus-visible + .slider { outline: 3px solid color-mix(in srgb, var(--ui-primary) 40%, transparent); }
