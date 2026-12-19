@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSS UI components demo</title>
+  <link rel="stylesheet" href="components.css">
+  <style>body { font-family: system-ui, sans-serif; max-width: 40rem; margin: 2rem auto; padding: 0 1rem; color: var(--ui-ink); } section { margin-bottom: 2rem; }</style>
+</head>
+<body>
+  <h1>CSS UI components</h1>
+
+  <section>
+    <h2>Buttons</h2>
+    <button class="btn btn-primary">Primary</button>
+    <button class="btn btn-outline">Outline</button>
+    <button class="btn btn-danger">Danger</button>
+    <button class="btn btn-primary" disabled>Disabled</button>
+  </section>
+
+  <section>
+    <h2>Card and badges</h2>
+    <div class="card">
+      <h3 class="card-title">Project status <span class="badge badge-success">Active</span> <span class="badge badge-danger">Blocked</span></h3>
+      <p>Cards group related content with a border, padding and a soft shadow.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Alerts</h2>
+    <p class="alert">Information message.</p>
+    <p class="alert alert-success">Saved successfully.</p>
+    <p class="alert alert-danger">Something went wrong.</p>
+  </section>
+
+  <section>
+    <h2>Form fields and switch</h2>
+    <label class="field">Name <input placeholder="Your name"></label>
+    <label class="field">Role <select><option>Student</option><option>Developer</option></select></label>
+    <label class="switch"><input type="checkbox" checked aria-label="Notifications"><span class="slider"></span></label> Notifications
+  </section>
+</body>
+</html>
